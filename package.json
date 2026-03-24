@@ -1,0 +1,24 @@
+{
+  "name": "web_aut_roberts_rolmanis_md2",
+  "version": "1.0.0",
+  "description": "MD2",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rprobertio4/WEB_AUT_ROBERTS_ROLMANIS_MD2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/rprobertio4/WEB_AUT_ROBERTS_ROLMANIS_MD2/issues"
+  },
+  "homepage": "https://github.com/rprobertio4/WEB_AUT_ROBERTS_ROLMANIS_MD2#readme",
+  "devDependencies": {
+    "cypress": "^15.12.0"
+  }
+}
